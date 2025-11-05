@@ -1,0 +1,40 @@
+.stats{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    grid-gap: 10px;
+    margin-inline: 300px;
+    margin-top: 50px;
+}
+.card{
+    background-color: blanchedalmond;
+    border-radius: 16px;
+    padding: 20px 10px;
+}
+.card h3{
+    font-size: 35px;
+    color: black;
+}
+.card Span{
+    font-size: 16px;
+    color: black;
+}
+.letter-density{
+    margin-inline: 300px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+.section-title{
+    font-weight: 500;
+}
+
+.purple {
+    background-color: #D3A1FA;
+}
+
+.yellow {
+    background-color: #FF9F00;
+}
+
+.peach {
+    background-color: #FF8159;
+}
